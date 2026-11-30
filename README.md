@@ -1,0 +1,1 @@
+# phpSqlite-etkinlik-rehberi
